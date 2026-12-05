@@ -29,4 +29,5 @@ ALTER TABLE organizations ENABLE ROW LEVEL SECURITY; ALTER TABLE organizations F
 CREATE POLICY tenant ON organizations USING (id=current_org());
 CREATE POLICY create_org ON organizations FOR INSERT WITH CHECK (true);
 GRANT SELECT,INSERT ON organizations,users TO app_user;
+GRANT USAGE ON SCHEMA public TO app_user;
 COMMIT;

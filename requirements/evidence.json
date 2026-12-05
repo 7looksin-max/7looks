@@ -4,12 +4,14 @@
  "items": [
   {
    "id": "R01-01",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {
@@ -62,12 +64,14 @@
   },
   {
    "id": "R01-08",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {
@@ -112,12 +116,14 @@
   },
   {
    "id": "R01-14",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {
@@ -1986,22 +1992,26 @@
   },
   {
    "id": "R15-01",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {
    "id": "R15-02",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {
@@ -3494,22 +3504,26 @@
   },
   {
    "id": "R30-02",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {
    "id": "R30-03",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {
@@ -3530,12 +3544,14 @@
   },
   {
    "id": "R30-06",
-   "state": "Specified",
+   "state": "In development",
    "impl_files": [],
    "test_files": [
     "tests/tenant-isolation/tenant_isolation.test.ts"
    ],
-   "evidence": [],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+   ],
    "risks": []
   },
   {

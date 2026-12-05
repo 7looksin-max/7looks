@@ -27,7 +27,7 @@ afterAll(() => admin.end());
 describe("M01A tenant isolation", () => {
   it("A reads only A locations", () => asTenant(A, async c => { const r = await c.query("SELECT id FROM locations"); expect(r.rows.map(x=>x.id)).toEqual([locA]); }));
   it("no tenant set => zero rows", () => asTenant(null, async c => { expect((await c.query("SELECT 1 FROM locations")).rowCount).toBe(0); }));
-  it("A cannot write B rows (RLS)", () => asTenant(A, async c => { await expect(c.query("INSERT INTO locations(organization_id,name) VALUES($1,'x')",[B])).rejects.toThrow(); }));
+  it("A cannot write B rows (RLS)", () => asTenant(A, async c => { await expect(c.query("INSERT INTO locations(organization_id,name) VALUES($1,'x')",[B])).rejects.toThrow(/row-level security/i); }));
   it("composite FK blocks cross-tenant link", async () => {
     await expect(admin.query("INSERT INTO membership_locations VALUES($1,$2,$3)",[A,mA,locB])).rejects.toThrow(/foreign key/i); });
   it("duplicate membership rejected", async () => {
