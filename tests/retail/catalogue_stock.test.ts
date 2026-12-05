@@ -93,11 +93,18 @@ describe("01B-1 stock ledger (R05) on real PostgreSQL", () => {
     const svc = await asOwner(c => mk(c, "SVC-1", "service"));
     await expect(open(svc, "1")).rejects.toThrow(Conflict);
   });
-  it("negative stock is prevented and leaves no trace", async () => {
+  it("a valid decrease works; going below zero is prevented and leaves no trace", async () => {
     const v = await asOwner(c => mk(c, "NEG-1")); await open(v, "5");
+    await asOwner(c => recordMovement(c, { locationId: loc1, variantId: v, quantity: "-2", kind: "adjustment", reason: "shrink" }));
+    expect(Number((await bal(v))?.on_hand)).toBe(3);
     await expect(asOwner(c => recordMovement(c, { locationId: loc1, variantId: v, quantity: "-10", kind: "adjustment", reason: "x" }))).rejects.toThrow(InsufficientStock);
-    expect(Number((await bal(v))?.on_hand)).toBe(5);
-    expect((await pool.query("SELECT 1 FROM stock_movements WHERE variant_id=$1", [v])).rowCount).toBe(1);
+    expect(Number((await bal(v))?.on_hand)).toBe(3);
+    expect((await pool.query("SELECT 1 FROM stock_movements WHERE variant_id=$1", [v])).rowCount).toBe(2);
+  });
+  it("a decrease with no stock record at all is refused", async () => {
+    const v = await asOwner(c => mk(c, "NEG-2"));
+    await expect(asOwner(c => recordMovement(c, { locationId: loc1, variantId: v, quantity: "-1", kind: "adjustment", reason: "x" }))).rejects.toThrow(InsufficientStock);
+    expect((await pool.query("SELECT 1 FROM stock_movements WHERE variant_id=$1", [v])).rowCount).toBe(0);
   });
   it("the movement ledger is immutable", async () => {
     await expect(asOwner(c => c.db.query("UPDATE stock_movements SET quantity = 99"))).rejects.toThrow();

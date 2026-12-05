@@ -571,7 +571,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -610,7 +610,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -625,7 +625,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -656,7 +656,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -679,7 +679,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -694,7 +694,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -829,7 +829,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -844,7 +844,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -859,7 +859,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -874,7 +874,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -913,7 +913,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -928,7 +928,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -951,7 +951,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
@@ -966,7 +966,7 @@
     "tests/retail/catalogue_stock.test.ts"
    ],
    "evidence": [
-    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
    ],
    "risks": []
   },
