@@ -1,5 +1,6 @@
-# Handover (session 1, step 4)
-Before: 19/19 local tests green (PG 16.16); step 3 (accept-invite, typecheck, CI) delivered, results NOT yet reported; PR CI result NOT yet reported.
-Step 4 (UNRUN): 0004 sessions migration, NestJS+Fastify API under apps/api/src, scripts/migrate.ts, tests/api/api.test.ts, ADR-0005 (proposed).
-Owner must: apply overlay, npm install, commit package-lock, npm run typecheck, DATABASE_URL=... npm run test:isolation, paste output.
-Next: fix failures, independent review, then 01A approval gate. Then 01B (catalogue, inventory, POS...).
+# Handover (session 1, gate prep)
+EVIDENCE (owner terminal, 2026-12-05 16:18): npm run test:isolation -> 4 files, 39/39 passed, exit=0, real PostgreSQL. Typecheck output not seen (cut off). CI result not reported.
+Built: migrations 0001-0004 (tenancy, RLS, users RLS fix, invites, expiry, sessions); modules/core/tenancy.ts; NestJS+Fastify API apps/api/src; tests (8 DB, 11 service, 7 accept-invite, 13 HTTP).
+Requirements: 0 of 457 Verified. 8 IDs In development. 17 X-* extension IDs not started.
+Open: audit upgrade (R-15), independent review, typecheck+CI confirmation, OIDC login, MFA, rate limiting, Idempotency-Key.
+Next: owner confirms typecheck+CI -> independent review -> gate decision -> 01B.

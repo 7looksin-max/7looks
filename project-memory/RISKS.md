@@ -13,3 +13,5 @@ R-11 create_session() is executable by app_user: a bug in the API process could 
 R-12 No login/OIDC: sessions can only be issued by server code (tests). Real users cannot sign in yet.
 R-13 Not built: rate limiting (R30-11), Idempotency-Key header, MFA/passkeys (R30-01), devices/login history (R30-05), org picker (GET my memberships).
 R-14 Step 4 (HTTP layer) unrun until owner pastes results; depends on step 3 being applied and green.
+R-15 npm audit (prod deps, 2026-12-05): 6 vulns (1 critical, 3 high, 2 moderate), all in fastify 4.28.1 / find-my-way, pulled in by @nestjs/platform-fastify 10.4.15. Listed advisories include schema/content-type validation bypass (we validate by hand, no Fastify schemas), a DoS, host/proto spoofing, and malformed URLs reaching not-found handlers. Impact on this code NOT verified. Fix = upgrade Nest/Fastify major version (breaking). Plan: separate PR + full test rerun, needs owner approval. Do not use `npm audit fix --force` blindly.
+R-16 Typecheck result for the merged code not yet reported by owner. CI result for the PR not yet reported.
