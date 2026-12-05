@@ -15,3 +15,6 @@ R-13 Not built: rate limiting (R30-11), Idempotency-Key header, MFA/passkeys (R3
 R-14 Step 4 (HTTP layer) unrun until owner pastes results; depends on step 3 being applied and green.
 R-15 npm audit (prod deps, 2026-12-05): 6 vulns (1 critical, 3 high, 2 moderate), all in fastify 4.28.1 / find-my-way, pulled in by @nestjs/platform-fastify 10.4.15. Listed advisories include schema/content-type validation bypass (we validate by hand, no Fastify schemas), a DoS, host/proto spoofing, and malformed URLs reaching not-found handlers. Impact on this code NOT verified. Fix = upgrade Nest/Fastify major version (breaking). Plan: separate PR + full test rerun, needs owner approval. Do not use `npm audit fix --force` blindly.
 R-16 Typecheck result for the merged code not yet reported by owner. CI result for the PR not yet reported.
+R-17 stock_balances is writable by app_user (needed for the projection trigger and reservations). Invariants rely on CHECK constraints + reconcile(); tighten with SECURITY DEFINER functions later.
+R-18 01B-1 has no HTTP routes or UI yet (service layer only).
+R-19 Gate 01A approved by owner on 2026-12-05 WITH open items: CI result unreported, no independent review, Fastify audit (R-15).

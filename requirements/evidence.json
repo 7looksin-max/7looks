@@ -562,10 +562,17 @@
   },
   {
    "id": "R04-01",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
@@ -594,18 +601,32 @@
   },
   {
    "id": "R04-05",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
    "id": "R04-06",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
@@ -626,10 +647,17 @@
   },
   {
    "id": "R04-09",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
@@ -642,18 +670,32 @@
   },
   {
    "id": "R04-11",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
    "id": "R04-12",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
@@ -778,34 +820,62 @@
   },
   {
    "id": "R05-01",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
    "id": "R05-02",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
    "id": "R05-03",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
    "id": "R05-04",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
@@ -834,18 +904,32 @@
   },
   {
    "id": "R05-08",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
    "id": "R05-09",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
@@ -858,18 +942,32 @@
   },
   {
    "id": "R05-11",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
    "id": "R05-12",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "service layer only; <date> 55/55 passed on PostgreSQL 16"
+   ],
    "risks": []
   },
   {
