@@ -7,3 +7,9 @@ R-5 PDF 01A (interviews/prototypes) wider than directive 01A. Directive treated 
 R-6 No independent QA/security review yet (see docs/reviews/M01A-review.md).
 R-7 npm audit: 6 vulns (3 moderate, 1 high, 2 critical) untriaged.
 R-8 users INSERT policy open for signup; revisit with auth design.
+R-9 Accept-invite requires users.email_verified_at, but nothing sets it yet (R01-02 verify email not built; app_user cannot UPDATE users by design). Accept is closed to real users until a privileged verifier exists.
+R-10 Typecheck added in step 3, not yet run by owner/CI.
+R-11 create_session() is executable by app_user: a bug in the API process could mint sessions. Split auth role when OIDC lands.
+R-12 No login/OIDC: sessions can only be issued by server code (tests). Real users cannot sign in yet.
+R-13 Not built: rate limiting (R30-11), Idempotency-Key header, MFA/passkeys (R30-01), devices/login history (R30-05), org picker (GET my memberships).
+R-14 Step 4 (HTTP layer) unrun until owner pastes results; depends on step 3 being applied and green.

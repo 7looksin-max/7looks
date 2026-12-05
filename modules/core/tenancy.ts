@@ -12,7 +12,7 @@ export type Ctx = {
 };
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-async function tx<T>(pool: Pool, fn: (c: PoolClient) => Promise<T>): Promise<T> {
+export async function tx<T>(pool: Pool, fn: (c: PoolClient) => Promise<T>): Promise<T> {
   const c = await pool.connect();
   try {
     await c.query("BEGIN");
@@ -102,4 +102,37 @@ export async function revokeMembership(ctx: Ctx, membershipId: string) {
   const r = await ctx.db.query("UPDATE memberships SET status='revoked' WHERE id=$1 AND status<>'revoked' RETURNING id", [membershipId]);
   if (r.rowCount !== 1) throw new NotFound("membership"); // other tenant's id is invisible under RLS
   await audit(ctx, "membership.revoked", membershipId);
+}
+
+// R01-14 accept: user must have a VERIFIED email matching the invite; generic error hides why (no oracle).
+export async function acceptInvite(pool: Pool, userId: string, orgId: string, inviteId: string): Promise<string> {
+  if (![userId, orgId, inviteId].every((v) => UUID.test(v))) throw new Forbidden("invite not valid");
+  return tx(pool, async (db) => {
+    await db.query("SELECT set_config('app.org_id',$1,true), set_config('app.user_id',$2,true)", [orgId, userId]);
+    const u = await db.query("SELECT email FROM users WHERE id=$1 AND email_verified_at IS NOT NULL", [userId]);
+    if (u.rowCount !== 1) throw new Forbidden("invite not valid");
+    const inv = await db.query(
+      "SELECT id,role_id,status FROM invites WHERE id=$1 AND lower(email)=lower($2) AND status IN ('pending','accepted') AND expires_at > now()",
+      [inviteId, u.rows[0].email]);
+    if (inv.rowCount !== 1) throw new Forbidden("invite not valid");
+    const existing = await db.query("SELECT id,status FROM memberships WHERE user_id=$1", [userId]);
+    if (inv.rows[0].status === "accepted") { // retry
+      if (existing.rowCount === 1 && existing.rows[0].status === "active") return existing.rows[0].id as string;
+      throw new Forbidden("invite not valid");
+    }
+    if (existing.rowCount === 1 && existing.rows[0].status === "active") { // already a member: never change their role
+      await db.query("UPDATE invites SET status='accepted' WHERE id=$1", [inviteId]);
+      return existing.rows[0].id as string;
+    }
+    const m = await db.query(
+      `INSERT INTO memberships(organization_id,user_id,role_id,status,org_wide) VALUES($1,$2,$3,'active',false)
+       ON CONFLICT (organization_id,user_id) DO UPDATE SET status='active', role_id=EXCLUDED.role_id, org_wide=false RETURNING id`,
+      [orgId, userId, inv.rows[0].role_id]);
+    const mid: string = m.rows[0].id;
+    await db.query("DELETE FROM membership_locations WHERE membership_id=$1", [mid]); // no stale branch grants after re-join
+    await db.query("UPDATE invites SET status='accepted' WHERE id=$1", [inviteId]);
+    await db.query("INSERT INTO audit_events(organization_id,actor_membership_id,action,target,correlation_id) VALUES($1,$2,'staff.joined',$3,$4)",
+      [orgId, mid, mid, randomUUID()]);
+    return mid;
+  });
 }

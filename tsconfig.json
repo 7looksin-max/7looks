@@ -1,0 +1,3 @@
+{"compilerOptions":{"target":"ES2022","module":"ESNext","moduleResolution":"Bundler","strict":true,"noEmit":true,"skipLibCheck":true,"types":["node"],
+  "experimentalDecorators":true,"emitDecoratorMetadata":false,"useDefineForClassFields":false},
+ "include":["apps","modules","tests","scripts","vitest.config.ts"]}

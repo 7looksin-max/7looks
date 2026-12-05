@@ -67,15 +67,15 @@ describe("M01A tenancy service (real PostgreSQL)", () => {
     await expect(asA(u3, c => requireLocation(c, locA2))).rejects.toThrow(Forbidden);
   });
   it("users table does not leak other tenants' emails", async () => {
-    const emails = (await asA(u1, c => c.db.query("SELECT email FROM users"))).rows.map((r: any) => r.email).sort();
+    const emails = (await asA(u1, async c => c.db.query("SELECT email FROM users"))).rows.map((r: any) => r.email).sort();
     expect(emails).toEqual(["u1@a.io", "u3@a.io", "u5@a.io"]);
   });
   it("every tenant table exposes only own-org rows", async () => {
     for (const t of ["roles", "memberships", "locations", "membership_locations", "audit_events", "invites"]) {
-      const r = await asA(u1, c => c.db.query(`SELECT count(*)::int AS n FROM ${t} WHERE organization_id <> $1`, [A]));
+      const r = await asA(u1, async c => c.db.query(`SELECT count(*)::int AS n FROM ${t} WHERE organization_id <> $1`, [A]));
       expect(r.rows[0].n, t).toBe(0);
     }
-    expect((await asA(u1, c => c.db.query("SELECT id FROM organizations"))).rows.map((r: any) => r.id)).toEqual([A]);
+    expect((await asA(u1, async c => c.db.query("SELECT id FROM organizations"))).rows.map((r: any) => r.id)).toEqual([A]);
   });
   it("R30-03 cross-tenant revoke fails and leaves the other tenant untouched", async () => {
     const bm = (await pool.query("SELECT id FROM memberships WHERE organization_id=$1", [B])).rows[0].id;

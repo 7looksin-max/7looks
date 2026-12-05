@@ -1,5 +1,5 @@
-# Handover (session 1, step 2)
-Run 1 (real PG 16.16): 5/8 passed; fixed app_user USAGE grant -> 8/8 passed (DB layer).
-Step 2 added (UNRUN until owner runs): 0002 migration (users RLS, org insert policy, invites), modules/core/tenancy.ts, tests/core/tenancy.test.ts (11 tests), vitest.config.ts (serial files).
-Run: export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"; DATABASE_URL=postgres://localhost/7looks_iso npm run test:isolation
-Next: paste results; fix; HTTP layer (NestJS/Fastify), sessions, accept-invite, independent review, then 01A gate.
+# Handover (session 1, step 4)
+Before: 19/19 local tests green (PG 16.16); step 3 (accept-invite, typecheck, CI) delivered, results NOT yet reported; PR CI result NOT yet reported.
+Step 4 (UNRUN): 0004 sessions migration, NestJS+Fastify API under apps/api/src, scripts/migrate.ts, tests/api/api.test.ts, ADR-0005 (proposed).
+Owner must: apply overlay, npm install, commit package-lock, npm run typecheck, DATABASE_URL=... npm run test:isolation, paste output.
+Next: fix failures, independent review, then 01A approval gate. Then 01B (catalogue, inventory, POS...).
