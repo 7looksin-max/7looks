@@ -1,5 +1,5 @@
 # ADR-0002 Tenancy and isolation
-Status: Proposed.
+Status: Accepted (owner, session 1).
 - tenant_id (organization_id) on every tenant table; UUID keys.
 - Composite FKs (organization_id, id) so cross-tenant refs are impossible.
 - RLS as defense in depth. App role NOLOGIN-inheritor, no BYPASSRLS, not table owner. Tenant set per transaction via set_config('app.org_id', ..., true) AFTER server verifies membership.

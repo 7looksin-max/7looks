@@ -4,12 +4,20 @@
  "items": [
   {
    "id": "R01-01",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {
@@ -62,12 +70,20 @@
   },
   {
    "id": "R01-08",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {
@@ -112,12 +128,20 @@
   },
   {
    "id": "R01-14",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {
@@ -538,10 +562,17 @@
   },
   {
    "id": "R04-01",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
@@ -570,18 +601,32 @@
   },
   {
    "id": "R04-05",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
    "id": "R04-06",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
@@ -602,10 +647,17 @@
   },
   {
    "id": "R04-09",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
@@ -618,18 +670,32 @@
   },
   {
    "id": "R04-11",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
    "id": "R04-12",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
@@ -754,34 +820,62 @@
   },
   {
    "id": "R05-01",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
    "id": "R05-02",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
    "id": "R05-03",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
    "id": "R05-04",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
@@ -810,18 +904,32 @@
   },
   {
    "id": "R05-08",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
    "id": "R05-09",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
@@ -834,18 +942,32 @@
   },
   {
    "id": "R05-11",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
    "id": "R05-12",
-   "state": "Not started",
-   "impl_files": [],
-   "test_files": [],
-   "evidence": [],
+   "state": "In development",
+   "impl_files": [
+    "modules/retail/",
+    "packages/db/migrations/0005_catalogue_stock.sql"
+   ],
+   "test_files": [
+    "tests/retail/catalogue_stock.test.ts"
+   ],
+   "evidence": [
+    "CORRECTION: 2026-12-05 16:24 run was 53/55 (2 failing, fix in progress). Earlier text '55/55 passed' was wrong."
+   ],
    "risks": []
   },
   {
@@ -1986,22 +2108,38 @@
   },
   {
    "id": "R15-01",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {
    "id": "R15-02",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {
@@ -3494,22 +3632,38 @@
   },
   {
    "id": "R30-02",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {
    "id": "R30-03",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {
@@ -3530,12 +3684,20 @@
   },
   {
    "id": "R30-06",
-   "state": "Specified",
-   "impl_files": [],
-   "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+   "state": "In development",
+   "impl_files": [
+    "packages/db/migrations/",
+    "modules/core/tenancy.ts",
+    "apps/api/src/"
    ],
-   "evidence": [],
+   "test_files": [
+    "tests/tenant-isolation/",
+    "tests/core/",
+    "tests/api/"
+   ],
+   "evidence": [
+    "2026-12-05 npm run test:isolation, PostgreSQL 16, 39/39 passed, exit 0 (DB+service+HTTP). Not Verified: no login/MFA, no independent review."
+   ],
    "risks": []
   },
   {

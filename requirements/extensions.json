@@ -1,0 +1,107 @@
+{
+ "note": "Extension IDs. NOT in source CSV. baseline.json unchanged. Approved by owner session 1.",
+ "items": [
+  {
+   "id": "X-01",
+   "name": "Unified 7Looks Core",
+   "source": "Directive s4/s12; PDF p.36",
+   "state": "Not started"
+  },
+  {
+   "id": "X-02",
+   "name": "Unified marketing website",
+   "source": "Directive s4; PDF p.6",
+   "state": "Not started"
+  },
+  {
+   "id": "X-03",
+   "name": "Subscription and entitlement management",
+   "source": "Directive s4; PDF p.4",
+   "state": "Not started"
+  },
+  {
+   "id": "X-04",
+   "name": "Reseller portal",
+   "source": "Directive s4/s5; PDF p.4,38",
+   "state": "Not started"
+  },
+  {
+   "id": "X-05",
+   "name": "Dynamic tenant branding",
+   "source": "Directive s4/s13; PDF p.5",
+   "state": "Not started"
+  },
+  {
+   "id": "X-06",
+   "name": "Global localization foundation",
+   "source": "Directive s4; PDF p.44",
+   "state": "Not started"
+  },
+  {
+   "id": "X-07",
+   "name": "Developer ecosystem",
+   "source": "Directive s4; PDF p.35",
+   "state": "Not started"
+  },
+  {
+   "id": "X-08",
+   "name": "Interface: Retail Admin",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-09",
+   "name": "Interface: Retail POS",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-10",
+   "name": "Interface: Owner app",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-11",
+   "name": "Interface: Staff app",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-12",
+   "name": "Interface: Inventory app",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-13",
+   "name": "Interface: Customer app",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-14",
+   "name": "Interface: Supplier portal",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-15",
+   "name": "Interface: Online store",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-16",
+   "name": "Interface: Customer display",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  },
+  {
+   "id": "X-17",
+   "name": "Interface: Self-checkout",
+   "source": "Directive s5; PDF p.39",
+   "state": "Not started"
+  }
+ ]
+}
