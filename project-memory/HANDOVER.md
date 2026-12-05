@@ -1,6 +1,5 @@
-# Handover (session 1)
-Done: repo init on branch feat/m01a-foundation; baseline.json 457 rows (449 R01-R30 + 8 SA); evidence.json (verified 0/457; 8 Specified); ADR 0001-0004 proposed; spec; SQL migration; vitest isolation tests; CI file; tokens.json.
-Environment: node 22, git, python. No pnpm, psql, docker, network. Agents/hooks/slash commands not exposed; skills read manually.
-NOT run: all tests. Next: run `DATABASE_URL=... npm i && npm run test:isolation` where Postgres exists (Claude Code or CI). Fix failures. Then API slice, QA + security review, approval gate.
-
-Session 1 update: owner approved ADRs, X-* IDs, org_wide flag. Tests still NOT run (no PostgreSQL here). Next: run isolation tests in Claude Code/CI.
+# Handover (session 1, step 2)
+Run 1 (real PG 16.16): 5/8 passed; fixed app_user USAGE grant -> 8/8 passed (DB layer).
+Step 2 added (UNRUN until owner runs): 0002 migration (users RLS, org insert policy, invites), modules/core/tenancy.ts, tests/core/tenancy.test.ts (11 tests), vitest.config.ts (serial files).
+Run: export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"; DATABASE_URL=postgres://localhost/7looks_iso npm run test:isolation
+Next: paste results; fix; HTTP layer (NestJS/Fastify), sessions, accept-invite, independent review, then 01A gate.

@@ -5,12 +5,17 @@
   {
    "id": "R01-01",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },
@@ -65,12 +70,17 @@
   {
    "id": "R01-08",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },
@@ -117,12 +127,17 @@
   {
    "id": "R01-14",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },
@@ -1993,24 +2008,34 @@
   {
    "id": "R15-01",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },
   {
    "id": "R15-02",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },
@@ -3505,24 +3530,34 @@
   {
    "id": "R30-02",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },
   {
    "id": "R30-03",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },
@@ -3545,12 +3580,17 @@
   {
    "id": "R30-06",
    "state": "In development",
-   "impl_files": [],
+   "impl_files": [
+    "packages/db/migrations/0001_tenancy.sql",
+    "packages/db/migrations/0002_users_rls_invites.sql",
+    "modules/core/tenancy.ts"
+   ],
    "test_files": [
-    "tests/tenant-isolation/tenant_isolation.test.ts"
+    "tests/tenant-isolation/tenant_isolation.test.ts",
+    "tests/core/tenancy.test.ts"
    ],
    "evidence": [
-    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 8/8 passed (DB layer only; no API yet)"
+    "2026-12-05 npm run test:isolation, PostgreSQL 16.16, 19/19 passed (DB + service layer; no HTTP API, sessions, MFA yet)"
    ],
    "risks": []
   },

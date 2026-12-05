@@ -1,7 +1,7 @@
 // Needs real PostgreSQL: DATABASE_URL=postgres://superuser... ; applies migration, then runs as app_user.
 import { describe, it, expect, beforeAll, afterAll } from "vitest";
 import { Client } from "pg";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 const url = process.env.DATABASE_URL; if (!url) throw new Error("DATABASE_URL required: no mocks allowed");
 const admin = new Client({ connectionString: url });
 let A: string, B: string, locA: string, locB: string, mA: string, userA: string;
@@ -13,7 +13,7 @@ const asTenant = async (org: string | null, fn: (c: Client) => Promise<any>) => 
 beforeAll(async () => {
   await admin.connect();
   await admin.query("DROP SCHEMA public CASCADE; CREATE SCHEMA public;");
-  await admin.query(readFileSync("packages/db/migrations/0001_tenancy.sql","utf8"));
+  for (const f of readdirSync("packages/db/migrations").sort()) await admin.query(readFileSync("packages/db/migrations/"+f,"utf8"));
   const o = async (n: string) => (await admin.query("INSERT INTO organizations(name,country,currency,timezone) VALUES($1,'IN','INR','Asia/Kolkata') RETURNING id",[n])).rows[0].id;
   A = await o("A"); B = await o("B");
   userA = (await admin.query("INSERT INTO users(email) VALUES('a@x.io') RETURNING id")).rows[0].id;
